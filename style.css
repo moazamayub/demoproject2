@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html ,body{
+margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+position: relative; 
+overflow: hidden;
+
+}
+
+.page{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  height: 100%;
+  width: 100%;
+overflow: hidden;
+background-color: black;
+}
+
+.content{
+    background-color: red;
+    height: 90%;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+}
+
+.info{
+    display: flex;
+    width: 100%;
+    justify-content: space-evenly;
+    padding: 20px;
+}
